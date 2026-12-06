@@ -1,0 +1,35 @@
+[
+  {
+    "source_file": "invoice_1.pdf",
+    "vendor": "Apex Robotics Supply",
+    "invoice_number": "INV-2026-101",
+    "date": "2026-11-20",
+    "subtotal": 240.0,
+    "tax": 43.2,
+    "total": 283.2,
+    "currency": "USD",
+    "extraction_mode": "deterministic"
+  },
+  {
+    "source_file": "invoice_2.pdf",
+    "vendor": "VoltPCB Fabrication",
+    "invoice_number": "INV-2026-102",
+    "date": "2026-11-22",
+    "subtotal": 480.0,
+    "tax": 86.4,
+    "total": 566.4,
+    "currency": "USD",
+    "extraction_mode": "deterministic"
+  },
+  {
+    "source_file": "invoice_3.pdf",
+    "vendor": "AeroMotion Bearings",
+    "invoice_number": "INV-2026-103",
+    "date": "2026-11-26",
+    "subtotal": 150.0,
+    "tax": 27.0,
+    "total": 177.0,
+    "currency": "USD",
+    "extraction_mode": "deterministic"
+  }
+]

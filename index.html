@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bezaleel Paul — Engineering Project Showcase</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0b1120; color: #e2e8f0; margin: 0; padding: 32px 20px; line-height: 1.55; }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    h1 { font-size: 2rem; margin-bottom: 6px; }
+    .sub { color: #94a3b8; margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .card img { width: 100%; height: 210px; object-fit: cover; background: #0f172a; }
+    .body { padding: 18px; flex: 1; display: flex; flex-direction: column; }
+    .tier { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 3px 9px; border-radius: 999px; margin-bottom: 10px; width: fit-content; }
+    .t1 { background: #0ea5e9; color: #082f49; }
+    .t2 { background: #22c55e; color: #052e16; }
+    .t3 { background: #f59e0b; color: #451a03; }
+    .t4 { background: #a855f7; color: #2e1065; }
+    h2 { font-size: 1.15rem; margin: 0 0 8px; }
+    p { color: #cbd5e1; font-size: 0.92rem; margin: 0 0 14px; flex: 1; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .links a { font-size: 12px; color: #38bdf8; text-decoration: none; background: #0f172a; border: 1px solid #334155; padding: 5px 10px; border-radius: 6px; }
+    .links a:hover { border-color: #38bdf8; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Engineering &amp; Robotics Project Showcase</h1>
+    <p class="sub">Progressive engineering builds ordered from foundational automation (Easy) to full-stack hardware &amp; robotics (Hard).</p>
+    <div class="grid">
+      <div class="card">
+        <div class="body">
+          <span class="tier t1">Level 1 · Easy</span>
+          <h2>Parallel PDF Data Extraction Pipeline</h2>
+          <p>Multi-threaded Python extractor using <code>pdfplumber</code>, <code>PyMuPDF</code>, <code>Pydantic</code>, and <code>openpyxl</code> to convert raw PDFs into validated JSON and styled Excel workbooks.</p>
+          <div class="links">
+            <a href="01-pdf-to-excel/output/invoices.xlsx">invoices.xlsx</a>
+            <a href="01-pdf-to-excel/output/invoices.json">invoices.json</a>
+            <a href="01-pdf-to-excel/samples/invoice_1.pdf">Sample PDF</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/shelfguard_rover_3d.png" alt="ShelfGuard Rover 3D CAD Render" />
+        <div class="body">
+          <span class="tier t2">Level 2 · Medium</span>
+          <h2>Parametric 3D Mechanical CAD</h2>
+          <p>3D-printable OpenSCAD rover chassis with M3 standoffs and ultrasonic sensor mounts, exported to watertight <code>.stl</code> / <code>.glb</code> and rendered in Blender 5.0.</p>
+          <div class="links">
+            <a href="02-cad-3d-modeling/shelfguard_chassis.FCStd">FreeCAD (.FCStd)</a>
+            <a href="02-cad-3d-modeling/shelfguard_chassis.step">STEP (.step)</a>
+            <a href="02-cad-3d-modeling/shelfguard_chassis_cad.stl">Watertight STL</a>
+            <a href="02-cad-3d-modeling/chassis.scad">chassis.scad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/kicad_flight_computer_3d.png" alt="KiCad 10 4-Board Avionics Assembly" />
+        <div class="body">
+          <span class="tier t3">Level 3 · Hard</span>
+          <h2>DRC-Clean Multi-Board KiCad 10 Avionics</h2>
+          <p>Four interconnected KiCad 10 boards (Flight Computer, PDB, TB6612 Driver, CAN/RF) verified with 0 DRC errors, exported via VRML to Blender EEVEE with end-to-end wiring.</p>
+          <div class="links">
+            <a href="03-kicad-pcb-avionics/flight_computer.kicad_pcb">flight_computer.kicad_pcb</a>
+            <a href="03-kicad-pcb-avionics/kicad_flight_computer_populated.glb">3D Assembly (.glb)</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/space_rover_kicad_3d.png" alt="Space Rover Cutaway with KiCad PCB" />
+        <div class="body">
+          <span class="tier t4">Level 4 · Complex</span>
+          <h2>End-to-End Autonomous Rover &amp; Space Model</h2>
+          <p>Complete hardware-software system: ESP32 C++ kinematics &amp; PID firmware, 2D raycast physics simulator, live telemetry web UI, KiCad PCB, and 6-wheel rocker-bogie cutaway.</p>
+          <div class="links">
+            <a href="04-full-robotics-product/space_rover_kicad.glb">Space Rover (.glb)</a>
+            <a href="04-full-robotics-product/architecture.html">Interactive Architecture</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
