@@ -1,15 +1,41 @@
-# Engineering & Robotics Project Showcase (Easy → Hard)
+# Engineering Portfolio
 
-A progressive collection of verified engineering builds, ordered from foundational automation scripts to full-stack hardware and robotics systems.
+A progressive set of engineering builds, ordered from a single automation script to a complete hardware product. Each level is self-contained and runnable.
 
-## Level 1 — Easy: Automated PDF Data Extraction Pipeline (`01-pdf-to-excel/`)
-- Parallel Python batch processor using `pdfplumber`, `PyMuPDF`, `Pydantic`, and `openpyxl` to extract structured fields from PDF documents into formatted Excel (`.xlsx`) and JSON.
+## Projects
 
-## Level 2 — Medium: Parametric 3D Mechanical CAD (`02-cad-3d-modeling/`)
-- Parametric OpenSCAD rover chassis (`chassis.scad`) with M3 mounting standoffs and ultrasonic sensor cutouts, exported as 3D-printable `.stl`/`.glb` and rendered in Blender 5.0.
+| Level | Project | What it demonstrates |
+|---|---|---|
+| 1 — Easy | [PDF data extraction](01-pdf-to-excel/) | Parallel Python pipeline (`pdfplumber`, PyMuPDF, Pydantic, openpyxl) turning invoice PDFs into validated Excel and JSON |
+| 2 — Medium | [Parametric CAD](02-cad-3d-modeling/) | OpenSCAD chassis with real mounting geometry, exported to printable STL/GLB and rendered in Blender |
+| 3 — Hard | [KiCad avionics](03-kicad-pcb-avionics/) | Four DRC-clean boards — flight computer, power distribution, motor driver, CAN radio — with 3D exports and wiring |
+| 4 — Flagship | [Full robotics product](04-full-robotics-product/) | ESP32 firmware, physics simulation, telemetry dashboard, avionics and a 6-wheel rocker-bogie rover |
 
-## Level 3 — Hard: Multi-Board KiCad 10 Avionics & Wiring (`03-kicad-pcb-avionics/`)
-- Four DRC-clean KiCad 10 boards (`flight_computer`, `pdb`, `motor_driver`, `can_radio` — `0` real violations, `0` unconnected items), exported via VRML into Blender EEVEE with 3D components and end-to-end wiring harnesses.
+## Quick start
 
-## Level 4 — Complex / Flagship: Full Robotics Product & Space Rover (`04-full-robotics-product/`)
-- End-to-end autonomous robotics system combining ESP32 C++ kinematics & PID firmware, 2D physics simulation, live telemetry web dashboard, KiCad avionics, 6-wheel rocker-bogie Space Rover 3D model, and interactive Archify system architecture.
+```bash
+# Level 1
+cd 01-pdf-to-excel
+pip install pdfplumber pymupdf pydantic openpyxl
+python extract.py samples/ --out output/
+
+# Level 2 (requires OpenSCAD)
+cd 02-cad-3d-modeling
+openscad -o chassis.stl chassis.scad
+```
+
+Levels 3 and 4 open in KiCad 10 and the companion robotics repository respectively.
+
+## Showcase
+
+Open [`index.html`](index.html) for the visual walkthrough of every build.
+
+## Repository layout
+
+```
+01-pdf-to-excel/          Extraction pipeline, samples and outputs
+02-cad-3d-modeling/       OpenSCAD source, STEP/STL/GLB exports
+03-kicad-pcb-avionics/    KiCad projects and 3D renders
+04-full-robotics-product/ Architecture and rover model
+index.html                Portfolio presentation
+```
